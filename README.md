@@ -1,6 +1,6 @@
-# Vehicle Detection Based Automatic Entry and Exit Gate using IR Sensors and LPC2129
+# Vehicle Detection Based Automatic Entry Gate using IR Sensors and LPC2129
 
-An embedded C mini project on the **LPC2129 (ARM7)** microcontroller. Two IR sensors detect a vehicle arriving and a vehicle leaving. The controller opens a servo-driven gate, shows the vehicle counts and gate status on an LCD, and gives feedback with LEDs and a buzzer. Up to **6 vehicles** are allowed inside at a time.
+This embedded C mini project is developed using the LPC2129 (ARM7) microcontroller to automate vehicle entry and exit monitoring. Two IR sensors are used to identify vehicles entering and leaving the parking area. The system controls a servo motor to operate the gate automatically, displays the vehicle count and gate condition on an LCD, and provides status indications through LEDs and a buzzer. The parking system is designed to accommodate a maximum of 6 vehicles at a time.
 
 ## Features
 - IR sensor 1 detects an **entering** vehicle, IR sensor 2 detects an **exiting** vehicle
@@ -71,4 +71,4 @@ The servo uses a 50 Hz PWM signal (20 ms period). A 1 ms pulse is the closed pos
 - Keil uVision4 (ARM compiler)
 - Proteus (simulation)
 
-AUTHOR NAME - RAKESH R
+AUTHOR NAME - SANMATHI B
